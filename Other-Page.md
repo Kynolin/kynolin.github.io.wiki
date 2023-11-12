@@ -1,0 +1,1 @@
+This page has a space in the title! It also links to [Home](https://github.com/Kynolin/kynolin.github.io/wiki).
